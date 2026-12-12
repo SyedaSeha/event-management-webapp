@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Horizon | Event Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Event Horizon</h1>
+        <p>Make Every Moment Memorable</p>
+    </header>
+
+    <main class="container">
+
+        <section class="event-section">
+            <h2>Upcoming Events</h2>
+            <p class="subtitle">Explore and manage your events</p>
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search events by name or date..."
+            >
+
+            <div id="eventList" class="event-list"></div>
+        </section>
+
+        <section class="form-section">
+            <h2>Add New Event</h2>
+
+            <form id="eventForm">
+
+                <label for="eventName">Event Name</label>
+                <input
+                    type="text"
+                    id="eventName"
+                    placeholder="Enter event name"
+                    required
+                >
+
+                <label for="eventDate">Event Date</label>
+                <input
+                    type="date"
+                    id="eventDate"
+                    required
+                >
+
+                <label for="eventDescription">Event Description</label>
+                <textarea
+                    id="eventDescription"
+                    rows="4"
+                    placeholder="Describe your event..."
+                    required
+                ></textarea>
+
+                <button type="submit">+ Add Event</button>
+
+                <p id="message"></p>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Created by Seha Banoori | © 2026 Event Horizon</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
